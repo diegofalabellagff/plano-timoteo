@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subway Timóteo rumo ao selo Super</title>
+<style>
+:root{--verde:#0a7d3c;--verde-claro:#e7f5ec;--amarelo:#ffc20a;--vermelho:#d93025;--vermelho-claro:#fdecea;--laranja:#e8890c;--laranja-claro:#fff4e0;--tinta:#1c2420;--cinza:#5f6b65;--linha:#e3e8e5;--fundo:#f4f7f5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--tinta);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.45}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 40px}
+header{background:var(--verde);color:#fff;border-radius:0 0 28px 28px;padding:28px 20px 18px;text-align:center;margin:0 -16px}
+header .loja{font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+header h1{font-size:26px;line-height:1.15;margin:6px 0 4px}
+header p{margin:0;opacity:.9;font-size:15px}
+#estrelas{width:100%;max-width:340px;height:92px;margin:8px auto 0;font-size:40px;letter-spacing:6px}
+.frase{background:#fff;color:var(--tinta);border-radius:16px;padding:12px 14px;font-size:15px;margin-top:6px}
+.frase b{color:var(--verde)}
+h2{display:flex;align-items:center;gap:10px;font-size:21px;margin:30px 0 12px}
+h2 span{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--verde);color:#fff;font-size:17px}
+.card{background:#fff;border:1px solid var(--linha);border-radius:18px;padding:16px;margin-bottom:12px}
+.card h3{margin:0 0 10px;font-size:16px}
+.niveis{display:flex;gap:6px}
+.niveis div{flex:1;text-align:center;padding:10px 0;border-radius:12px;background:var(--verde-claro);color:var(--verde);font-weight:700}
+.niveis .aqui{background:var(--verde);color:#fff;position:relative}
+.niveis .aqui::after{content:"você está aqui";position:absolute;left:50%;top:100%;transform:translateX(-50%);white-space:nowrap;font-size:11px;font-weight:600;color:var(--verde);padding-top:4px}
+.niveis .meta{background:#fff;border:2px dashed var(--amarelo);color:var(--tinta)}
+.ind{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--linha)}
+.ind:first-of-type{border-top:0;padding-top:0}
+.ind:last-child{padding-bottom:0}
+.ind .txt{flex:1;min-width:0}
+.ind .nome{font-weight:700;font-size:15px}
+.ind .regra{font-size:13px;color:var(--cinza)}
+.ind .valor{font-size:24px;font-weight:800;white-space:nowrap}
+.selo{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;margin-top:4px}
+.ok{background:var(--verde-claro);color:var(--verde)}
+.risco{background:var(--laranja-claro);color:var(--laranja)}
+.falta{background:var(--vermelho-claro);color:var(--vermelho)}
+.barra{height:10px;border-radius:999px;background:var(--linha);overflow:hidden;margin-top:8px}
+.barra i{display:block;height:100%;border-radius:999px;width:0;transition:width 1.1s ease}
+.motivo{display:grid;grid-template-columns:118px 1fr 22px;align-items:center;gap:8px;font-size:14px;margin-top:8px}
+.motivo .barra{margin:0;height:14px}
+.motivo b{text-align:right}
+.conta{display:flex;gap:10px}
+.conta div{flex:1;background:var(--fundo);border-radius:14px;padding:12px;text-align:center;font-size:13px;color:var(--cinza)}
+.conta strong{display:block;font-size:30px;color:var(--tinta);line-height:1.1}
+.meta-box{background:var(--amarelo);border-radius:18px;padding:16px;margin-bottom:12px;font-weight:600}
+.meta-box small{display:block;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:12px;margin-bottom:4px}
+.passo{display:flex;gap:12px;align-items:flex-start}
+.passo .ico{flex:none;width:46px;height:46px;border-radius:14px;background:var(--verde-claro);display:grid;place-items:center;font-size:24px}
+.passo h3{margin:0 0 2px;font-size:16px}
+.passo p{margin:0;font-size:14px;color:var(--cinza)}
+.passo .num{color:var(--verde)}
+footer{text-align:center;font-size:12px;color:var(--cinza);margin-top:22px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="loja">Subway Timóteo · iFood</div>
+  <h1>Falta pouco para o selo Super</h1>
+  <p>Plano de ação até 31/12</p>
+  <div id="estrelas" role="img" aria-label="Cinco estrelas, a última acendendo">★★★★☆</div>
+  <div class="frase">Três indicadores valem para o selo. Dois já estão aprovados. <b>Só a nota de avaliação precisa subir de 4,6 para 4,7.</b></div>
+</header>
+
+<h2><span>1</span>Diagnóstico</h2>
+
+<div class="card" style="padding-bottom:30px">
+  <h3>Nível da loja no programa</h3>
+  <div class="niveis"><div>1</div><div>2</div><div>3</div><div class="aqui">4</div><div class="meta">⭐ Super</div></div>
+</div>
+
+<div class="card">
+  <h3>Os três indicadores</h3>
+  <div class="ind">
+    <div class="txt">
+      <div class="nome">⭐ Nota de avaliação</div>
+      <div class="regra">Precisa ser 4,7 ou mais</div>
+      <div class="barra"><i data-w="92" style="background:var(--vermelho)"></i></div>
+      <span class="selo falta">Falta 0,1</span>
+    </div>
+    <div class="valor" style="color:var(--vermelho)">4,6</div>
+  </div>
+  <div class="ind">
+    <div class="txt">
+      <div class="nome">🚫 Cancelamentos pela loja</div>
+      <div class="regra">Limite de 1% dos pedidos</div>
+      <div class="barra"><i data-w="98" style="background:var(--laranja)"></i></div>
+      <span class="selo risco">Aprovado, mas no limite</span>
+    </div>
+    <div class="valor" style="color:var(--laranja)">0,98%</div>
+  </div>
+  <div class="ind">
+    <div class="txt">
+      <div class="nome">💬 Pedidos com chamado</div>
+      <div class="regra">Limite de 2,5% dos pedidos</div>
+      <div class="barra"><i data-w="13" style="background:var(--verde)"></i></div>
+      <span class="selo ok">Aprovado com folga</span>
+    </div>
+    <div class="valor" style="color:var(--verde)">0,33%</div>
+  </div>
+</div>
+
+<div class="card">
+  <h3>De onde vieram as 15 notas baixas (outubro a dezembro)</h3>
+  <div class="motivo"><span>🛵 Entrega</span><div class="barra"><i data-w="100" style="background:var(--vermelho)"></i></div><b>5</b></div>
+  <div class="motivo"><span>🥪 Montagem</span><div class="barra"><i data-w="100" style="background:var(--vermelho)"></i></div><b>5</b></div>
+  <div class="motivo"><span>🙋 Atendimento</span><div class="barra"><i data-w="60" style="background:var(--laranja)"></i></div><b>3</b></div>
+  <div class="motivo"><span>🧊 Lanche frio</span><div class="barra"><i data-w="40" style="background:var(--laranja)"></i></div><b>2</b></div>
+  <p style="font-size:13px;color:var(--cinza);margin:12px 0 0">Montagem inclui molho faltando, pouco recheio e sabor. Temperatura também é o ponto mais citado pelos clientes em "o que pode melhorar".</p>
+</div>
+
+<div class="card">
+  <h3>A conta da nota</h3>
+  <div class="conta">
+    <div><strong>16</strong>notas 5 seguidas levam a loja a 4,7</div>
+    <div><strong>12</strong>notas 5 são gastas para compensar uma única nota 1</div>
+  </div>
+</div>
+
+<h2><span>2</span>O que fazer</h2>
+
+<div class="meta-box"><small>Meta até 31/12</small>Toda avaliação nota 5 e nenhum pedido cancelado pela loja.</div>
+
+<div class="card passo"><div class="ico">🔥</div><div><h3><span class="num">1.</span> Lanche quente</h3><p>Tostar todo pedido de delivery e montar só quando o entregador estiver a caminho.</p></div></div>
+<div class="card passo"><div class="ico">✅</div><div><h3><span class="num">2.</span> Conferir antes de lacrar</h3><p>Ler o cupom item por item. Atenção a molho, recheio e ao que o cliente pediu para tirar.</p></div></div>
+<div class="card passo"><div class="ico">⏸️</div><div><h3><span class="num">3.</span> Faltou ingrediente? Pausar o item</h3><p>Pausar no cardápio do iFood na hora. Se o pedido já entrou, combinar a troca pelo chat e entregar. Cancelar é o último recurso.</p></div></div>
+<div class="card passo"><div class="ico">💬</div><div><h3><span class="num">4.</span> Chat em até 2 minutos</h3><p>Uma pessoa responsável pelo chat em cada turno. Nenhuma mensagem sem resposta.</p></div></div>
+<div class="card passo"><div class="ico">🛵</div><div><h3><span class="num">5.</span> De olho na entrega</h3><p>Entregador demorou ou pedido parado? Acionar o suporte do iFood e avisar o cliente antes que ele reclame.</p></div></div>
+<div class="card passo"><div class="ico">⭐</div><div><h3><span class="num">6.</span> Pedir a avaliação</h3><p>Bilhete simples na embalagem pedindo a avaliação no app. Sem oferecer brinde em troca.</p></div></div>
+
+<footer>Dados do Portal do Parceiro iFood, atualizados em 14/12/2026.<br>A próxima avaliação do selo acontece em 10/01 e considera outubro, novembro e dezembro.</footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie_light.min.js"></script>
+<script>
+var anim={"v":"5.7.0","fr":30,"ip":0,"op":150,"w":600,"h":160,"assets":[],"layers":[{"ty":4,"nm":"estrela1","ip":0,"op":150,"st":0,"ks":{"o":{"a":0,"k":100},"r":{"a":0,"k":0},"p":{"a":0,"k":[70,80,0]},"a":{"a":0,"k":[0,0,0]},"s":{"a":1,"k":[{"t":0,"s":[0,0,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":6,"s":[0,0,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":15,"s":[125,125,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":21,"s":[100,100,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":136,"s":[100,100,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":146,"s":[0,0,100]}]}},"shapes":[{"ty":"gr","nm":"star","it":[{"ty":"sh","ks":{"a":0,"k":{"c":true,"v":[[0.0,-42.0],[10.58,-14.56],[39.94,-12.98],[17.12,5.56],[24.69,33.98],[0.0,18.0],[-24.69,33.98],[-17.12,5.56],[-39.94,-12.98],[-10.58,-14.56]],"i":[[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0]],"o":[[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0]]}}},{"ty":"fl","c":{"a":0,"k":[1,0.76,0.03,1]},"o":{"a":0,"k":100}},{"ty":"tr","p":{"a":0,"k":[0,0]},"a":{"a":0,"k":[0,0]},"s":{"a":0,"k":[100,100]},"r":{"a":0,"k":0},"o":{"a":0,"k":100}}]}]},{"ty":4,"nm":"estrela2","ip":0,"op":150,"st":0,"ks":{"o":{"a":0,"k":100},"r":{"a":0,"k":0},"p":{"a":0,"k":[185,80,0]},"a":{"a":0,"k":[0,0,0]},"s":{"a":1,"k":[{"t":0,"s":[0,0,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":15,"s":[0,0,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":24,"s":[125,125,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":30,"s":[100,100,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":136,"s":[100,100,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":146,"s":[0,0,100]}]}},"shapes":[{"ty":"gr","nm":"star","it":[{"ty":"sh","ks":{"a":0,"k":{"c":true,"v":[[0.0,-42.0],[10.58,-14.56],[39.94,-12.98],[17.12,5.56],[24.69,33.98],[0.0,18.0],[-24.69,33.98],[-17.12,5.56],[-39.94,-12.98],[-10.58,-14.56]],"i":[[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0]],"o":[[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0]]}}},{"ty":"fl","c":{"a":0,"k":[1,0.76,0.03,1]},"o":{"a":0,"k":100}},{"ty":"tr","p":{"a":0,"k":[0,0]},"a":{"a":0,"k":[0,0]},"s":{"a":0,"k":[100,100]},"r":{"a":0,"k":0},"o":{"a":0,"k":100}}]}]},{"ty":4,"nm":"estrela3","ip":0,"op":150,"st":0,"ks":{"o":{"a":0,"k":100},"r":{"a":0,"k":0},"p":{"a":0,"k":[300,80,0]},"a":{"a":0,"k":[0,0,0]},"s":{"a":1,"k":[{"t":0,"s":[0,0,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":24,"s":[0,0,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":33,"s":[125,125,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":39,"s":[100,100,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":136,"s":[100,100,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":146,"s":[0,0,100]}]}},"shapes":[{"ty":"gr","nm":"star","it":[{"ty":"sh","ks":{"a":0,"k":{"c":true,"v":[[0.0,-42.0],[10.58,-14.56],[39.94,-12.98],[17.12,5.56],[24.69,33.98],[0.0,18.0],[-24.69,33.98],[-17.12,5.56],[-39.94,-12.98],[-10.58,-14.56]],"i":[[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0]],"o":[[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0]]}}},{"ty":"fl","c":{"a":0,"k":[1,0.76,0.03,1]},"o":{"a":0,"k":100}},{"ty":"tr","p":{"a":0,"k":[0,0]},"a":{"a":0,"k":[0,0]},"s":{"a":0,"k":[100,100]},"r":{"a":0,"k":0},"o":{"a":0,"k":100}}]}]},{"ty":4,"nm":"estrela4","ip":0,"op":150,"st":0,"ks":{"o":{"a":0,"k":100},"r":{"a":0,"k":0},"p":{"a":0,"k":[415,80,0]},"a":{"a":0,"k":[0,0,0]},"s":{"a":1,"k":[{"t":0,"s":[0,0,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":33,"s":[0,0,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":42,"s":[125,125,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":48,"s":[100,100,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":136,"s":[100,100,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":146,"s":[0,0,100]}]}},"shapes":[{"ty":"gr","nm":"star","it":[{"ty":"sh","ks":{"a":0,"k":{"c":true,"v":[[0.0,-42.0],[10.58,-14.56],[39.94,-12.98],[17.12,5.56],[24.69,33.98],[0.0,18.0],[-24.69,33.98],[-17.12,5.56],[-39.94,-12.98],[-10.58,-14.56]],"i":[[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0]],"o":[[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0]]}}},{"ty":"fl","c":{"a":0,"k":[1,0.76,0.03,1]},"o":{"a":0,"k":100}},{"ty":"tr","p":{"a":0,"k":[0,0]},"a":{"a":0,"k":[0,0]},"s":{"a":0,"k":[100,100]},"r":{"a":0,"k":0},"o":{"a":0,"k":100}}]}]},{"ty":4,"nm":"estrela5","ip":0,"op":150,"st":0,"ks":{"o":{"a":0,"k":100},"r":{"a":1,"k":[{"t":76,"s":[0],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":86,"s":[-14],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":96,"s":[0],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":150,"s":[0]}]},"p":{"a":0,"k":[530,80,0]},"a":{"a":0,"k":[0,0,0]},"s":{"a":1,"k":[{"t":0,"s":[0,0,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":42,"s":[0,0,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":51,"s":[125,125,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":57,"s":[100,100,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":78,"s":[100,100,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":86,"s":[145,145,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":96,"s":[100,100,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":136,"s":[100,100,100],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":146,"s":[0,0,100]}]}},"shapes":[{"ty":"gr","nm":"star","it":[{"ty":"sh","ks":{"a":0,"k":{"c":true,"v":[[0.0,-42.0],[10.58,-14.56],[39.94,-12.98],[17.12,5.56],[24.69,33.98],[0.0,18.0],[-24.69,33.98],[-17.12,5.56],[-39.94,-12.98],[-10.58,-14.56]],"i":[[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0]],"o":[[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0]]}}},{"ty":"fl","c":{"a":1,"k":[{"t":0,"s":[0.82,0.84,0.86,1],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":76,"s":[0.82,0.84,0.86,1],"i":{"x":[0.3],"y":[1]},"o":{"x":[0.5],"y":[0]}},{"t":86,"s":[1,0.76,0.03,1]}]},"o":{"a":0,"k":100}},{"ty":"tr","p":{"a":0,"k":[0,0]},"a":{"a":0,"k":[0,0]},"s":{"a":0,"k":[100,100]},"r":{"a":0,"k":0},"o":{"a":0,"k":100}}]}]}]};
+try{
+  var el=document.getElementById('estrelas');
+  if(window.lottie){el.textContent='';lottie.loadAnimation({container:el,renderer:'svg',loop:true,autoplay:true,animationData:anim});}
+}catch(e){}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.style.width=e.target.dataset.w+'%';io.unobserve(e.target);}});},{threshold:.4});
+document.querySelectorAll('.barra i').forEach(function(b){io.observe(b);});
+</script>
+</body>
+</html>
